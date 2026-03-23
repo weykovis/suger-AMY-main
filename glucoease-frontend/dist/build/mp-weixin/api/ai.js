@@ -1,0 +1,1 @@
+"use strict";const t=require("../utils/request.js"),e={chat:(e,a={})=>t.api.post("/api/ai/chat",{message:e,dialect:a.dialect||"mandarin",diabetes_type:a.diabetes_type,target_low:a.target_low,target_high:a.target_high,conversation_history:a.conversation_history||[]})};exports.aiApi=e;

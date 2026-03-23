@@ -1,0 +1,18 @@
+project_name: "蓝诺 (GlucoEase)"
+project_type: "mobile-app"
+project_level: 2
+output_folder: "docs"
+communication_language: "Chinese"
+
+project_description: "AI 驱动的无感化糖尿病健康伙伴"
+
+tech_stack:
+  frontend: "uni-app + Vue3 + Pinia + Element Plus"
+  backend: "FastAPI + SQLAlchemy + asyncpg"
+  database: "PostgreSQL + Redis"
+  ai: "DeepSeek-V3 + 火山引擎 ASR/TTS"
+
+team_size: 7
+sprint_duration_weeks: 2
+total_sprints: 5
+target_mvp_weeks: 10

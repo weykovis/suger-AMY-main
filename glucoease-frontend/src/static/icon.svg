@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="180" fill="url(#bg)"/>
+  <g fill="#ffffff">
+    <circle cx="512" cy="380" r="120"/>
+    <path d="M412 520 Q512 620 612 520 L612 700 L412 700 Z"/>
+    <path d="M350 750 L674 750 L674 780 L350 780 Z"/>
+  </g>
+  <text x="512" y="900" text-anchor="middle" font-size="80" font-weight="bold" fill="#ffffff">蓝诺</text>
+</svg>
